@@ -1,0 +1,18 @@
+# Core
+numpy
+pandas
+scipy
+
+# Data
+yfinance        # requires query1/query2.finance.yahoo.com in network allowlist
+
+# RL (PPO + baselines)
+stable-baselines3
+gymnasium
+torch
+
+# Plotting / analysis
+matplotlib
+
+# Testing
+pytest
